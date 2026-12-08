@@ -1,9 +1,6 @@
 # Theatertechniek
 
-Branch|[![Travis CI logo](pics/TravisCI.png)](https://travis-ci.org)
----|---
-`master`|[![Build Status](https://travis-ci.org/richelbilderbeek/theatertechniek.svg?branch=master)](https://travis-ci.org/richelbilderbeek/theatertechniek)
-`develop`|[![Build Status](https://travis-ci.org/richelbilderbeek/theatertechniek.svg?branch=develop)](https://travis-ci.org/richelbilderbeek/theatertechniek)
+Website: [https://richelbilderbeek.github.io/theatertechniek/](https://richelbilderbeek.github.io/theatertechniek/)
 
 These stagecraft videos are created by Richel Bilderbeek as course material for the course 'Stagecraft'.
 
@@ -23,5 +20,4 @@ The conversion from WMV to OGV tried (but with terrible results):
 <code>
 for x in *.wmv; do avconv -i "$x" -flags +ilme+ildct+alt "`basename "$x" .wmv`.ogv"; done
 </code>
-
 
