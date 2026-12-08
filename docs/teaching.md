@@ -8,7 +8,7 @@ Here I put all the material developed.
 
 - [De Drie Theaterwetten](https://github.com/richelbilderbeek/DeDrieTheaterwetten)
 - [Hoe rol ik een kabel op?](ScHoeRolIkEenKabelOp.doc)
-- [Hoe gain ik een mic in? (video)](https://github.com/richelbilderbeek/theatertechniek/blob/master/vids/ScHoeGainIkEenMicIn.wmv)
+- [Hoe gain ik een mic in? (video)](https://github.com/richelbilderbeek/theatertechniek/blob/main/vids/ScHoeGainIkEenMicIn.wmv)
 - [1. Hoe ziet een theaterzaal eruit?](ScQrt1Ex1HoeZietEenTheaterzaalEruit.doc)
 - [2. Wat wil/ga je leren?](ScQrt1Ex2WatWilGaJeLeren.doc)
 - [3. Welke lampen zijn er?](ScQrt1Ex3WelkeLampenZijnEr.docx)
@@ -26,7 +26,7 @@ Here I put all the material developed.
 - [Example lightplan: The Weddings #2](pics/ScLightPlanWeddings2009_2.PNG)
 - [Example lightplan: The Weddings #3](pics/ScLightPlanWeddings2009_3.PNG)
 - [The Love Machine](pics/ScLoveMachine.jpg)
-- [Hoe softpatch ik? (video)](https://github.com/richelbilderbeek/theatertechniek/blob/master/vids/ScHoeSoftpatchIk.wmv)
+- [Hoe softpatch ik? (video)](https://github.com/richelbilderbeek/theatertechniek/blob/main/vids/ScHoeSoftpatchIk.wmv)
 - [Hoe bouw ik een theater op (16 assignments project)?](ScQrt2HoeBouwIkEenTheaterOp.doc)
 - [All VMBO 't Venster filters](ScQrt2AllFilters.xls)
 - [1. How to design your light, part 1](ScQrt2Ex1.doc)
@@ -39,16 +39,16 @@ Here I put all the material developed.
 
 ## Quarter 3: Sound
 
-- [Hoe gain ik een mic in? (video)](https://github.com/richelbilderbeek/theatertechniek/blob/master/vids/ScHoeGainIkEenMicIn.wmv)
-- [Hoe neem ik op een MD op? (video)](https://github.com/richelbilderbeek/theatertechniek/blob/master/vids/ScHoeNeemIkEenMdOp20080929.wmv)
-- [Hoe sluit ik een passieve speaker aan? (video)](https://github.com/richelbilderbeek/theatertechniek/blob/master/vids/ScHoeSluitIkEenPassieveSpeakerAan.wmv)
-- [How to pass the practical test? (video)](https://github.com/richelbilderbeek/theatertechniek/blob/master/vids/ScQrt3HowToDoTheTest.wmv)
+- [Hoe gain ik een mic in? (video)](https://github.com/richelbilderbeek/theatertechniek/blob/main/vids/ScHoeGainIkEenMicIn.wmv)
+- [Hoe neem ik op een MD op? (video)](https://github.com/richelbilderbeek/theatertechniek/blob/main/vids/ScHoeNeemIkEenMdOp20080929.wmv)
+- [Hoe sluit ik een passieve speaker aan? (video)](https://github.com/richelbilderbeek/theatertechniek/blob/main/vids/ScHoeSluitIkEenPassieveSpeakerAan.wmv)
+- [How to pass the practical test? (video)](https://github.com/richelbilderbeek/theatertechniek/blob/main/vids/ScQrt3HowToDoTheTest.wmv)
 - Test with Hometrainer exercise 'Theatertechniek: Geluidstechniek'
 
 ## Quarter 4: Scenery
 
 - [Example of how to pass the assignments](ScQrt4Example.doc)
-- [Example: decor 'Kansspel' (SketchUp model)](https://github.com/richelbilderbeek/theatertechniek/blob/master/ScDecorKansspel.skp)
+- [Example: decor 'Kansspel' (SketchUp model)](https://github.com/richelbilderbeek/theatertechniek/blob/main/ScDecorKansspel.skp)
 - [Checklist of how your assignment will be rated](ScQrt4Checklist.doc)
 - [Example, period 4](ScTtPer4Voorbeeld.doc)
 
@@ -62,7 +62,7 @@ Here I put all the material developed.
 - [Hoe capture ik een video?](ScHoeCaptureIkEenVideo.doc)
 - [Exercises filmtechniek (16 assignments project)](ScQrt6OpdrachtenFilm.doc)
 - [Opdrachten film](ScOpdrachtenFilm.doc)
-- [How to prevent a screensaver: a hardware approach (video)](https://github.com/richelbilderbeek/theatertechniek/blob/master/vids/ScHowToPreventScreensaver.wmv)
+- [How to prevent a screensaver: a hardware approach (video)](https://github.com/richelbilderbeek/theatertechniek/blob/main/vids/ScHowToPreventScreensaver.wmv)
 
 ## Quarter 7: Doing an own theatre play
 

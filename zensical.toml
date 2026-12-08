@@ -4,7 +4,7 @@
 site_name = "Theatertechniek"
 site_url = "https://richelbilderbeek.github.io/theatertechniek/"
 repo_url = "https://github.com/richelbilderbeek/theatertechniek"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Home" = "index.md" },
